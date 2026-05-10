@@ -93,19 +93,19 @@ class User extends Authenticatable
     {
         $middleInitial = $this->middle_name ? mb_substr($this->middle_name, 0, 1, 'UTF-8') . '. ' : '';
 
-        return trim($this->first_name . ' ' . $middleInitial . $this->last_name . ' ' . $this->suffix);
+        return trim($this->first_name. ' ' . $middleInitial . $this->last_name . ' ' . $this->suffix);
     }
 
 
     public function customName(){
         $reverseName = $this->last_name . ' ' . substr($this->first_name, 0, 1) . '.';
 
-        return $reverseName;    
+        return $reverseName; 
     }
 
 
 
-    public function hey(){
+    public function hey (){
     
     }
 
